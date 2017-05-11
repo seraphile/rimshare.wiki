@@ -1,0 +1,1 @@
+###### <sub>This page is accurate for version A17 of Rimworld</sub>
