@@ -1,1 +1,1 @@
-###### <sub>This page is accurate for version A17 of Rimworld</sub>
+###### <sub>This wiki is accurate for version A17 of Rimworld</sub>
