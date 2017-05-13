@@ -43,4 +43,7 @@ However this xml doesn't ask us for a texture path to our alpha mask. When it lo
 ## Important things to remember
 * Your texture and alpha mask should be the same image size (e.g. 128x128px)
 * Your mask file needs to be in the same folder as its corresponding texture
-* The mask has to have an identical name to its original texture except for a `m` appended to the end (e.g. `LABRATORY.png`:arrow_right:`LABRATORYm.png` or `Pig_side.png`:arrow_right:`Pig_sidem.png`)
+* The mask has to have an identical name to its original texture except for a `m` appended to the end (e.g. `LABRATORY.png`  :arrow_right:  `LABRATORYm.png` or `Pig_side.png`  :arrow_right:  `Pig_sidem.png`)
+
+
+<h6 align="right">Written by Sera</h6>
