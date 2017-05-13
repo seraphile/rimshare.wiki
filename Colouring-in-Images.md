@@ -1,4 +1,4 @@
-A majority of rimworld textures are mainly black & white, so the game can the images itself. Thats how rimworld draws a table made of wood as brown, while a table made of jade is green.
+A majority of rimworld textures are mainly black & white, so the game can colour the images itself. Thats how rimworld draws a table made of wood as brown, while a table made of jade is green.
 <p align="center"><img src="https://github.com/seraphile/rimshare/blob/master/Tutorial%20Assets/DeerBaby_side%20copy.png?raw=true"><img src="https://github.com/seraphile/rimshare/blob/master/Tutorial%20Assets/DeerBaby_side%20done.png?raw=true"></p>
 <h6 align="center">for example, this baby deer</h6>
 
