@@ -38,7 +38,7 @@ How does this work with XML? Well here is the the relevant XML for our deer:
 ```
 The `<color>` tag defines what colour we want our deer to be with [RGB values](https://www.w3schools.com/colors/colors_rgb.asp), while `<shaderType>` defines that we want to use an alpha mask. If we wanted to not use an alpha mask, just our fill colour, we would use `<shaderType>CutoutSkin</shaderType>` instead.
 
-However this xml doesn't ask us for a texture path to our alpha mask. When it looks for the `DeerBaby` texture, rimworld is looking for `DeerBaby_front.png`,`DeerBaby_side.png` and `DeerBaby_back.png`. When we tell rimworld that the shader type is `CutoutComplex` it will also look the alpha mask textures `DeerBaby_frontm.png`,`DeerBaby_sidem.png` and `DeerBaby_backm.png` at the same location. 
+However this xml doesn't ask us for a texture path to our alpha mask. When it looks for the `DeerBaby` texture, rimworld is looking for `DeerBaby_front.png`,`DeerBaby_side.png` and `DeerBaby_back.png`. When we tell rimworld that the shader type is `CutoutComplex` it will also look for the alpha mask textures `DeerBaby_frontm.png`,`DeerBaby_sidem.png` and `DeerBaby_backm.png` at the same location. 
 
 ## Important things to remember
 * Your texture and alpha mask should be the same image size (e.g. 128x128px)
