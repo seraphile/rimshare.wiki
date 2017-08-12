@@ -16,10 +16,10 @@ My personal recommendation for image editing and drawing
 
 
 ## Format
-Rimworld only recognizes `.png` files. If you try and use any other file format for your mod textures, Rimworld won't be able to read it and will throw up an error. 
+Rimworld only recognizes `.png` files. If you try and use any other file format for your mod textures, Rimworld won't be able to read it and will throw up an error.
 
 ## Shape & Size
-Rimworld Textures are usually either 1x1 (e.g. 64x64px) or 2x1 (e.g. 64x128px) in dimension. A majority of vanilla textures have a width/length of either 64, 128, 256 or 512px. Unless specified otherwise with xml, most texture will be resized to the size of a single item/tile/square in rimworld. However feel free to go larger than rimworld vanilla texture sizes, as this tends reflect in quality in-game.
+Rimworld Textures are usually either 1x1 (e.g. 64x64px) or 2x1 (e.g. 128x64px) in dimension. A majority of vanilla textures have a width/length of either 64, 128, 256 or 512px. Unless specified otherwise with xml, most texture will be resized to the size of a single item/tile/square in rimworld. However feel free to go larger than rimworld vanilla texture sizes, as this tends reflect in quality in-game.
 >Todo: Insert comparison of vanilla sizing verse upscaling
 
 ## Outlines
